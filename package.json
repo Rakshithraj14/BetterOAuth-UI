@@ -1,0 +1,34 @@
+{
+  "name": "betteroauth-ui",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "better-auth": "^1.4.7",
+    "better-call": "^1.1.5",
+    "defu": "^6.1.4",
+    "jose": "^6.1.3",
+    "kysely": "^0.28.9",
+    "nanostores": "^1.1.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.11.0",
+    "rou3": "^0.7.12",
+    "scheduler": "^0.27.0",
+    "set-cookie-parser": "^2.7.2",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^7.3.0"
+  }
+}
